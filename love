@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="Generator" content="Kate, the KDE Advanced Text Editor" />
+<title>Безымянный</title>
+</head>
+<!-- Highlighting: "None" -->
+<body>
+<pre style='color:#1f1c1b;background-color:#ffffff;'>
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;ru&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+&lt;title&gt;System Scan&lt;/title&gt;
+
+&lt;style&gt;
+body{
+    margin:0;
+    background:#000;
+    color:#00ff00;
+    font-family:monospace;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    text-align:center;
+}
+
+#container{
+    padding:20px;
+}
+
+.final{
+    color:#ff4d6d;
+    font-size:32px;
+}
+&lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;div id=&quot;container&quot;&gt;
+    &lt;h2&gt;ERROR 404&lt;/h2&gt;
+    &lt;p&gt;Любовь не найдена...&lt;/p&gt;
+    &lt;p id=&quot;status&quot;&gt;Поиск...&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+
+let steps = [
+    &quot;Поиск...&quot;,
+    &quot;Сканирование памяти...&quot;,
+    &quot;Анализ чувств...&quot;,
+    &quot;Проверка сердца...&quot;,
+    &quot;Совпадение найдено...&quot;
+];
+
+let i = 0;
+
+let interval = setInterval(() =&gt; {
+
+    document.getElementById(&quot;status&quot;).innerText = steps[i];
+
+    i++;
+
+    if(i &gt;= steps.length){
+
+        clearInterval(interval);
+
+        setTimeout(() =&gt; {
+
+            document.getElementById(&quot;container&quot;).innerHTML = `
+                &lt;div class=&quot;final&quot;&gt;
+                    ❤️
+                    &lt;br&gt;&lt;br&gt;
+                    Результат найден
+                    &lt;br&gt;&lt;br&gt;
+                    Источник любви:
+                    &lt;br&gt;
+                    Юленька
+                    &lt;br&gt;&lt;br&gt;
+                    Я люблю тебя
+                &lt;/div&gt;
+            `;
+
+        },1000);
+    }
+
+},1500);
+
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+
+</pre>
+</body>
+</html>
